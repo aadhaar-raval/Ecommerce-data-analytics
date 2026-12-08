@@ -32,13 +32,13 @@ This repository contains the files for an end-to-end E-Commerce Data Analytics p
 ## Power BI Dashboard Screenshots
 
 ### 1. Product Performance Analysis
-![Product Performance](Dashboard_Screenshots/01_Product_Performance_Analysis.webp)
+![Product Performance](Dashboard_screenshots/01_Product_Performance_Analysis.webp)
 
 ### 2. Customer Analysis & Insights
-![Customer Analysis](Dashboard_Screenshots/02_Customer_Analysis_Insights.webp)
+![Customer Analysis](Dashboard_screenshots/02_Customer_Analysis_Insights.webp)
 
 ### 3. E-Commerce Sales Overview
-![Sales Overview](Dashboard_Screenshots/03_Ecommerce_Sales_Overview.webp)
+![Sales Overview](Dashboard_screenshots/03_Ecommerce_Sales_Overview.webp)
 
 ### 4. Order & Delivery Analysis
-![Order Delivery](Dashboard_Screenshots/04_Order_Delivery_Analysis.webp)
+![Order Delivery](Dashboard_screenshots/04_Order_Delivery_Analysis.webp)
