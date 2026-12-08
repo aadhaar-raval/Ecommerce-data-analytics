@@ -42,3 +42,8 @@ This repository contains the files for an end-to-end E-Commerce Data Analytics p
 
 ### 4. Order & Delivery Analysis
 ![Order Delivery](Dashboard_screenshots/04_Order_Delivery_Analysis.webp)
+
+
+## Project Documentation
+
+[View Complete Project Documentation (PDF)](Ecommerce_Data_Analytics_Project_Documentation.pdf)
