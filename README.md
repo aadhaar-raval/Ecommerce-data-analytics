@@ -28,3 +28,18 @@ This repository contains the files for an end-to-end E-Commerce Data Analytics p
 - The uploaded Power BI deliverable is a `.pbip` project, not a `.pbix` file.
 - Before making this repository public, inspect the data files and remove or anonymize any customer names, email addresses, phone numbers, street addresses, order identifiers, or other private/business-sensitive information. Do not publish confidential data.
 - File paths, database connections, and data-source settings may need to be updated on another computer.
+
+## Power BI Dashboard Screenshots
+
+### 1. E-Commerce Sales Overview
+![Sales Overview](Dashboard_Screenshots/03_Ecommerce_Sales_Overview.webp)
+
+### 2. Product Performance Analysis
+![Product Performance](Dashboard_Screenshots/01_Product_Performance_Analysis.webp)
+
+### 3. Customer Analysis & Insights
+![Customer Analysis](Dashboard_Screenshots/02_Customer_Analysis_Insights.webp)
+
+### 4. Order & Delivery Analysis
+![Order Delivery](Dashboard_Screenshots/04_Order_Delivery_Analysis.webp)
+
